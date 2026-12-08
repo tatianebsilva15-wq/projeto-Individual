@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanchi - Anime Collection</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="cabecalho">
+        <div class="container">
+
+            <a href="#" class="logo">Tanchi<span>.</span></a>
+
+            <nav aria-label="Navegação principal">
+                <a href="#inicio">Início</a>
+                <a href="#colecao">Minha coleção</a>
+                <a href="#cadastro">Adicionar anime</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main>
+        <section class="inicio" id="inicio">
+            <div class="container">
+                <h1>Seu universo de animes começa aqui.</h1>
+
+                <p>
+                    Organize sua coleção, acompanhe seus animes
+                    favoritos e descubra novas histórias.
+                </p>
+
+                <a href="#cadastro" class="botao">Adicionar anime</a>
+            </div>
+
+        </section>
+
+        <section class="colecao" id="colecao">
+            <div class="container">
+
+                <h2>Minha coleção</h2>
+
+                <p class="descricao">
+                    Todos os seus animes favoritos em um só lugar.
+                </p>
+
+                <label for="filtro-genero">Filtrar por gênero:</label>
+
+                <select id="filtro-genero">
+                    <option value="">Todos os gêneros</option>
+                    <option value="Ação">Ação</option>
+                    <option value="Romance">Romance</option>
+                    <option value="Fantasia">Fantasia</option>
+                    <option value="Comédia">Comédia</option>
+                    <option value="Terror">Terror</option>
+                </select>
+
+                <button type="button" id="btn-filtrar">
+                    Filtrar
+                </button>
+
+                <p id="total-animes">Total de animes: 0</p>
+
+                <div class="lista-animes" id="lista-animes">
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="cadastro" id="cadastro">
+            <div class="container">
+
+                <h2>Adicionar anime</h2>
+
+                <p class="descricao">
+                    Cadastre um novo anime na sua coleção.
+                </p>
+
+                <form id="form-anime" novalidate>
+
+                    <div class="campo">
+                        <label for="nome">Nome do anime</label>
+                        <input type="text" id="nome" name="nome" placeholder="Ex: Naruto" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="genero">Gênero</label>
+                        <select id="genero" name="genero" required>
+                            <option value="">Selecione o gênero</option>
+                            <option value="Ação">Ação</option>
+                            <option value="Romance">Romance</option>
+                            <option value="Fantasia">Fantasia</option>
+                            <option value="Comédia">Comédia</option>
+                            <option value="Terror">Terror</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="episodios">Quantidade de episódios</label>
+                        <input type="number" id="episodios" name="episodios" min="1" placeholder="Ex: 220" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="ano">Ano de lançamento</label>
+                        <input type="number" id="ano" name="ano" min="1900" placeholder="Ex: 2002" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="status">Status</label>
+                        <select id="status" name="status" required>
+                            <option value="">Selecione o status</option>
+                            <option value="Assistindo">Assistindo</option>
+                            <option value="Concluído">Concluído</option>
+                            <option value="Quero assistir">Quero assistir</option>
+                        </select>
+                    </div>
+
+                    <p id="mensagem-erro" role="alert"></p>
+
+                    <button type="submit" class="botao">
+                        Cadastrar anime
+                    </button>
+
+                </form>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <p>© 2026 Tanchi — Anime Collection. Técnico em Informática para Internet. </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
