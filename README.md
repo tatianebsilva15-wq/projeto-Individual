@@ -29,7 +29,7 @@ Tema: Coleção de animes.
 
  ## API
 
-MockAPI: (link)
+MockAPI: (https://6b0f637cc997849d0c50ae20.mockapi.io/animes)
 
  ## Acesso
 

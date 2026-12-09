@@ -1,0 +1,138 @@
+{
+  "info": {
+    "_postman_id": "f1a92908-9721-4d2d-ad76-92b3b97e9221",
+    "name": "Tanchi - Anime Collection",
+    "description": "Métodos\n\n- GET /animes – lista todos os animes cadastrados.\n    \n- GET /animes/{id} – busca um anime pelo ID.\n    \n- POST /animes – cadastra um novo anime.\n    \n- PUT /animes/{id} – atualiza os dados de um anime.\n    \n- DELETE /animes/{id} – exclui um anime.\n    \n\nTestes realizados\n\n- GET: 200 OK.\n    \n- POST: 201 Created.\n    \n- GET por ID: 200 OK.\n    \n- PUT: 200 OK.\n    \n- DELETE: 200 OK.\n    \n\nTodas as requisições foram testadas no Postman e apresentaram os resultados esperados.\n\nSegurança\n\nA API utilizada no projeto não exige autenticação para realizar as operações. Como os endpoints são acessíveis sem autenticação, existe o risco de pessoas não autorizadas consultarem, cadastrarem, alterarem ou excluírem registros. Por isso, o projeto utiliza apenas dados fictícios, sem informações pessoais ou sensíveis.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "58228355",
+    "_collection_link": "https://go.postman.co/collection/58228355-f1a92908-9721-4d2d-ad76-92b3b97e9221?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "GET - Listar animes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://6b0f637cc997849d0c50ae20.mockapi.io/animes",
+          "protocol": "https",
+          "host": [
+            "6b0f637cc997849d0c50ae20",
+            "mockapi",
+            "io"
+          ],
+          "path": [
+            "animes"
+          ]
+        },
+        "description": "Consulta todos os animes cadastrados na coleção Tanchi, retornando seus dados armazenados na API."
+      },
+      "response": []
+    },
+    {
+      "name": "POST - Cadastrar anime",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nome\": \"Demon Slayer\",\r\n    \"genero\": \"Ação\",\r\n    \"episodios\": 26,\r\n    \"ano\": 2019,\r\n    \"status\": \"Concluído\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://6b0f637cc997849d0c50ae20.mockapi.io/animes",
+          "protocol": "https",
+          "host": [
+            "6b0f637cc997849d0c50ae20",
+            "mockapi",
+            "io"
+          ],
+          "path": [
+            "animes"
+          ]
+        },
+        "description": "Cadastra um novo anime na coleção Tanchi, enviando os dados de nome, gênero, quantidade de episódios, ano de lançamento e status."
+      },
+      "response": []
+    },
+    {
+      "name": "PUT - Atualizar anime",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nome\": \"Demon Slayer\",\r\n  \"genero\": \"Ação\",\r\n  \"episodios\": 26,\r\n  \"ano\": 2019,\r\n  \"status\": \"Assistindo\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://6b0f637cc997849d0c50ae20.mockapi.io/animes/10",
+          "protocol": "https",
+          "host": [
+            "6b0f637cc997849d0c50ae20",
+            "mockapi",
+            "io"
+          ],
+          "path": [
+            "animes",
+            "10"
+          ]
+        },
+        "description": "Atualiza os dados de um anime já cadastrado na coleção Tanchi, utilizando o ID para localizar o registro e enviar as novas informações."
+      },
+      "response": []
+    },
+    {
+      "name": "DELETE - Excluir anime",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://6b0f637cc997849d0c50ae20.mockapi.io/animes/10",
+          "protocol": "https",
+          "host": [
+            "6b0f637cc997849d0c50ae20",
+            "mockapi",
+            "io"
+          ],
+          "path": [
+            "animes",
+            "10"
+          ]
+        },
+        "description": "Exclui um anime cadastrado na coleção Tanchi, identificando o registro pelo seu ID."
+      },
+      "response": []
+    },
+    {
+      "name": "GET - Buscar anime por ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://6b0f637cc997849d0c50ae20.mockapi.io/animes/10",
+          "protocol": "https",
+          "host": [
+            "6b0f637cc997849d0c50ae20",
+            "mockapi",
+            "io"
+          ],
+          "path": [
+            "animes",
+            "10"
+          ]
+        },
+        "description": "Busca e retorna os dados de um anime específico cadastrado na coleção Tanchi, utilizando o ID informado na URL."
+      },
+      "response": []
+    }
+  ]
+}
