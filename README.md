@@ -31,6 +31,8 @@ Tema: Coleção de animes.
 
 MockAPI: (https://6b0f637cc997849d0c50ae20.mockapi.io/animes)
 
+Link da URL da MockApi:https://mockapi.io/projects/6b0f637cc997849d0c50ae21
+
 ## Acesso
 
 Acesso local: Abra o arquivo index.html no navegador.
