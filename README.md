@@ -31,10 +31,10 @@ Tema: Coleção de animes.
 
 MockAPI: (https://6b0f637cc997849d0c50ae20.mockapi.io/animes)
 
- ## Acesso
+## Acesso
 
-Abra o arquivo index.html no navegador.
+Acesso local: Abra o arquivo index.html no navegador.
 
-⸻
+Acesso online: https://tatianebsilva15-wq.github.io/projeto-Individual/
 
 Projeto individual — Técnico em Informática para Internet | Módulo II
